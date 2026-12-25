@@ -18,13 +18,12 @@ Run the following command to create SSH key.
 ssh-keygen -t ed25519 -C "aamir.ai2025@gmail.com"
 ```
 
-A message to give path to store the key will appear with default path as `~/.ssh`. Press Enter to accept the default path. Passphrase will be asked twice, give the passphrase.
+A message to give path to store the key will appear with default path as `~/.ssh`. Press Enter to accept the default path. Passphrase will be asked twice for which we need to follow the following two instructions.
+
+1. First time, enter the passphrase and also check the tick box of “Remember password” and then click “OK”.
+2. Second time enter the passphrase and this time there will be no check box, so enter passphrase and click “OK”.
 
 The generated key will be saved to `~/.ssh/id_ed25519.pub`.
-
-The folder tree will look like the one shown below and the file `config` will be added in Step-4.
-
-![image](folder_tree.png){width=500px}
 
 ## Step-3: Add Key to GitHub
 
@@ -52,6 +51,10 @@ EOF
 chmod +x ~/.config/plasma-workspace/env/askpass.sh
 ```
 
+The folder tree will look like the one shown below and the file `config` will be added in Step-4.
+
+![image](folder_tree.png){width=500px}
+
 Create the file `~/.ssh/config` and add the following line.
 
 ```
@@ -72,7 +75,9 @@ Run the following command.
 ssh -T git@github.com
 ```
 
-Type **Yes** for the fingerprint prompt and you are done.
+A dialogue box of “Unknown SSH Host Key - SSH Credentials” will appear. Click Yes and you are done.
+
+Next, the passphrase key dialogue box will appear, check the “Remember password” box, enter the password and click “OK”.
 
 ## Step-6: Setup Local Folder
 
