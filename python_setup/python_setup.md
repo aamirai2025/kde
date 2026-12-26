@@ -63,6 +63,8 @@ Common packages are
 7. plotly
 8. seaborn
 9. manim
+10. packmol
+11. moltemplate
 
 Keep updating the requirements.
 
